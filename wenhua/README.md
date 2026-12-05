@@ -1,6 +1,6 @@
 # WenHua Rules
 
-![Updated](https://img.shields.io/badge/Updated-2026--11--28-success)
+![Updated](https://img.shields.io/badge/Updated-2026--12--05-success)
 
 ## Statistics
 | Region | Domains | Keywords | Total |
