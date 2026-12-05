@@ -1,12 +1,12 @@
 # Huatai Rules
 
-![Updated](https://img.shields.io/badge/Updated-2026--11--28-success)
+![Updated](https://img.shields.io/badge/Updated-2026--12--05-success)
 
 ## Statistics
 | Region | Domains | Keywords | Total |
 |--------|---------|----------|-------|
 | CN | 26 | 0 | 26 |
-| HK | 15 | 0 | 15 |
+| HK | 20 | 0 | 20 |
 | US | 8 | 0 | 8 |
 | SG | 6 | 0 | 6 |
 
