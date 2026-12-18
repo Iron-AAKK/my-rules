@@ -1,11 +1,11 @@
 # WenHua Rules
 
-![Updated](https://img.shields.io/badge/Updated-2026--12--12-success)
+![Updated](https://img.shields.io/badge/Updated-2026--12--18-success)
 
 ## Statistics
 | Region | Domains | Keywords | Total |
 |--------|---------|----------|-------|
-| CN | 42 | 0 | 42 |
+| CN | 20 | 0 | 20 |
 
 ## Files
 - `wenhua_cn.list`
